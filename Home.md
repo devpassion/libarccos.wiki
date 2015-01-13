@@ -19,6 +19,7 @@ Now, it is possible to provide a typelist with an object-like syntax, for exampl
 
 `Typelist<float, int>::AddHead<int> // daclare an <int, float, int> typelist`
 `Typelist<float, int>::Contains<int>::value // true`
+
 `Typelist<float, int, double>::Erase<int, short> // declare an <float, short, double typelist`
 `Typelist<float, int, double>::equal<int, short>::value // false`
 `Typelist<float, int, double>::equal<float, int, double>::value // true`
